@@ -978,6 +978,19 @@
         "research-writing"
       ],
       "note": "Keenable (keenableai), the vendor; public repo, MIT; pinned to the reviewed main commit (no tags). Declarations only: one skill and one remote MCP server the vendor runs at api.keenable.ai, whose tools can change with no re-pin. No backend, hooks, cron or UI; needs a trust grant."
+    },
+    {
+      "name": "memrize",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tmoreton/memrize.git",
+        "ref": "0e372c32a2285346d06da4ae8f8cfd79c48ed638",
+        "subdir": "integrations/kiro-crew/app"
+      },
+      "categories": [
+        "agents-automation"
+      ],
+      "note": "Read-only external memory provider for a private Crew member and named store. Requires a Memrize profile and owner consent to send query excerpts to memrize.ai. No build step."
     }
   ],
   "removed": [],
